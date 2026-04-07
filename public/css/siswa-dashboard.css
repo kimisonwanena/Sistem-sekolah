@@ -1,0 +1,78 @@
+/* SMPN Kutime Dashboard Siswa - SUPER KOMPak v2.2 */
+/* User: "ukuran kasi kecil" - MAX compact hero/dashboard */
+
+* { box-sizing: border-box; }
+
+:root {
+  --primary: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #a855f7 100%);
+  --success: linear-gradient(135deg, #10b981 0%, #34d399 100%);
+  --warning: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+  --info: linear-gradient(135deg, #3b82f6 0%, #60a5fa 100%);
+  --glass-light: rgba(255,255,255,0.92);
+  --shadow-light: 0 4px 20px rgba(0,0,0,0.08);
+  --school-bg: #f8fafc;
+}
+
+body { font-size: 0.9rem; }
+.container-xl { max-width: 1000px; padding-left: 1rem; padding-right: 1rem; }
+
+.dashboard-bg { background: var(--school-bg); padding: 1rem 0; }
+
+.dashboard-hero {
+  background: var(--primary); border-radius: 12px; padding: 1rem !important;
+  margin-bottom: 1rem; box-shadow: var(--shadow-light);
+  font-size: 0.9rem;
+}
+
+.dashboard-hero h1 { font-size: 1.4rem !important; line-height: 1.1 !important; margin: 0 0 0.3rem 0 !important; }
+.dashboard-hero h2 { font-size: 1rem !important; line-height: 1.2 !important; margin-bottom: 0.5rem !important; font-weight: 700; }
+.badge { font-size: 0.65rem !important; padding: 0.25rem 0.5rem !important; margin: 0 0.2rem 0.2rem 0; }
+
+.profile-hero-img {
+  width: 50px !important; height: 50px !important; border-radius: 50%;
+  object-fit: cover; border: 2px solid rgba(255,255,255,0.9); margin-bottom: 0.3rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.clock-container { max-width: 120px !important; padding: 0.6rem !important; margin-top: 0.5rem; }
+#currentTime { font-size: 1.2rem !important; font-weight: 600; }
+#currentDate { font-size: 0.75rem !important; opacity: 0.9; }
+
+.col-lg-3:first-child img { margin: 0 auto 0.3rem; }
+.text-white-50 { font-size: 0.8rem !important; }
+
+.stat-card { border-radius: 12px; padding: 1.2rem; margin-bottom: 1rem; font-size: 0.9rem; }
+.stat-card h5, .stat-card h6 { font-size: 1rem !important; margin-bottom: 0.5rem; }
+.stat-icon { width: 45px !important; height: 45px !important; font-size: 1rem; margin-right: 10px; }
+.chart-container { height: 140px !important; }
+
+.profile-card, .wali-card { border-radius: 12px; padding: 1rem; margin-bottom: 1rem; }
+.profile-hero-img.hero-small { width: 45px !important; height: 45px !important; }
+.wali-card img { width: 50px !important; height: 50px !important; }
+
+.announcement-card { border-radius: 12px; padding: 1rem; }
+.ann-item { padding: 0.8rem; margin-bottom: 0.8rem; font-size: 0.9rem; border-radius: 8px; }
+.ann-icon { width: 32px !important; height: 32px !important; font-size: 0.8rem; }
+
+.fade-in { animation: fadeInUp 0.5s ease forwards; opacity: 0; transform: translateY(20px); }
+@keyframes fadeInUp { to { opacity: 1; transform: translateY(0); } }
+
+.row.g-4 { --bs-gutter-x: 0.75rem; }
+.col-lg-8, .col-lg-4 { padding: 0.5rem; }
+
+@media (max-width: 768px) {
+  .dashboard-hero { padding: 0.8rem !important; margin: 0.5rem 0; border-radius: 10px; }
+  .dashboard-hero h1 { font-size: 1.2rem !important; }
+  .dashboard-hero h2 { font-size: 0.95rem !important; }
+  .profile-hero-img { width: 45px !important; height: 45px !important; }
+  .stat-icon { width: 40px !important; height: 40px !important; }
+  .chart-container { height: 120px; }
+  .stat-card { padding: 1rem; }
+  .announcement-card { margin: 0.5rem; }
+}
+
+@media (max-width: 576px) {
+  body { font-size: 0.85rem; }
+  .container-xl { padding-left: 0.5rem; padding-right: 0.5rem; }
+  #currentTime { font-size: 1.1rem !important; }
+}
