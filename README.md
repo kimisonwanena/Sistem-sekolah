@@ -57,3 +57,86 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+# 🎓 Sistem Informasi Sekolah
+
+Aplikasi ini adalah sistem informasi sekolah berbasis Laravel yang digunakan untuk mengelola data siswa, guru, dan kegiatan akademik.
+
+---
+
+## 🚀 Fitur Utama
+
+* Login (Admin / Guru / Siswa)
+* Dashboard
+* Manajemen Data Siswa
+* Manajemen Data Guru
+* Manajemen Kelas
+* (Tambahkan fitur kamu di sini)
+
+---
+
+## 🛠️ Teknologi
+
+* PHP (Laravel)
+* MySQL
+* Node.js (Vite)
+
+---
+
+## ⚙️ Cara Menjalankan Project
+
+1. Clone repository
+
+```
+git clone https://github.com/kimisonwanena/Sistem-sekolah.git
+cd Sistem-sekolah
+```
+
+2. Install dependency
+
+```
+composer install
+npm install
+```
+
+3. Copy file environment
+
+```
+cp .env.example .env
+php artisan key:generate
+```
+
+4. Setting database di file `.env`
+
+5. Migrasi database
+
+```
+php artisan migrate --seed
+```
+
+6. Jalankan project
+
+```
+npm run build
+php artisan serve
+```
+
+Akses di browser:
+http://127.0.0.1:8000
+
+---
+
+## 📂 Struktur Project
+
+* `app/` → logic aplikasi
+* `routes/` → routing
+* `resources/views/` → tampilan
+* `database/` → migration & seed
+
+---
+
+## 👨‍💻 Developer
+
+* Kimison Wanena
+
+---
